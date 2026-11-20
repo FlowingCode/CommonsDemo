@@ -11,6 +11,20 @@ This library provides UI classes used in [Flowing Code Add-ons](https://addonsv2
 | 24-25 | 5.x |
 | 14-23 | 3.x |
 
+## Maven install
+
+Add the following dependency in your pom.xml file:
+
+```xml
+<dependency>
+   <groupId>com.flowingcode.vaadin.addons.demo</groupId>
+   <artifactId>commons-demo</artifactId>
+   <version>X.Y.Z</version>
+</dependency>
+```
+
+Release versions are available from Maven Central repository. For SNAPSHOT versions see [here](https://maven.flowingcode.com/snapshots/).
+
 ## Tabbed Demo
 
 The central component is the `TabbedDemo` layout, where a `SplitLayout` showcases add-on examples and, optionally, their corresponding source code.  The layout accommodates the inclusion of multiple demonstrations in tab form, which allows users to easily switch between different examples for a comprehensive exploration of the add-on features. `TabbedDemo` also has options for choosing between light and dark themes (enabling evaluation of styles in both scenarios), hiding the source code, and switching the orientation of the split layout (by default, it automatically adjusts to vertical or horizontal based on the screen ratio).
