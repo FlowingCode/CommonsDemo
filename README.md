@@ -23,7 +23,7 @@ Add the following dependency in your pom.xml file:
 </dependency>
 ```
 
-Release versions are available from Maven Central repository. For SNAPSHOT versions see [here](https://maven.flowingcode.com/snapshots/).
+Release versions are available from Maven Central repository. SNAPSHOT versions are published to [GitHub Packages](https://github.com/FlowingCode/CommonsDemo/packages) (`https://maven.pkg.github.com/FlowingCode/CommonsDemo`), which requires authenticating with a GitHub token that has the `read:packages` scope.
 
 ## Tabbed Demo
 
